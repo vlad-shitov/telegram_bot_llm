@@ -161,11 +161,11 @@ docker compose up --build -d
 
 ### Взаимодействие с ботом
 
-![Чат с ботом](![alt text](image-6.png))
+![Чат с ботом](![alt text](image-5.png))
 
 ### Демонстрация RabbitMQ
 
-![Дашборд RabbitMQ](![alt text](image-5.png))
+![Дашборд RabbitMQ](![alt text](image-6.png))
 
 ### Тесты
 
